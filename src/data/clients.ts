@@ -613,6 +613,28 @@ export const CLIENTS: Client[] = [
             website: 'https://incy.cc/'
         }
     },
+    {
+        id: 'dodo',
+        name: 'DoDo APP',
+        core: 'xray',
+        platforms: ['android', 'ios', 'macos', 'windows'],
+        description: 'Xray client for Remnawave subscriptions: Xray JSON, balancers, routing and server descriptions.',
+        logo: '/clients/logo/dodo-dark.svg',
+        badges: {
+            hwid: true
+        },
+        downloadLinks: {
+            android: 'https://play.google.com/store/apps/details?id=app.dodo.jaman',
+            ios: 'https://apps.apple.com/app/dodo-app/id6759006686',
+            macos: 'https://apps.apple.com/app/dodo-app/id6759006686',
+            windows: 'https://dodoproxy.app/windows/'
+        },
+        links: {
+            website: 'https://dodoproxy.app/',
+            telegram: 'https://t.me/dododeveloper',
+            github: 'https://github.com/Jaman003/dodo_program'
+        }
+    },
    {
         id: 'renoarx',
         name: 'RenoarX',
