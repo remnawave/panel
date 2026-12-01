@@ -646,6 +646,29 @@ export const CLIENTS: Client[] = [
         links: {
             github: 'https://github.com/mihail-jdanov/DeskBox'
         }
+    },
+    {
+        id: 'ghostlane',
+        name: 'Ghostlane',
+        core: 'other',
+        platforms: ['android', 'ios', 'macos', 'windows', 'linux'],
+        description:
+            'Open-source client with VLESS (Reality, XHTTP), Hysteria2, Trojan, Shadowsocks and VMess.',
+        logo: '/clients/logo/ghostlane-dark.svg',
+        badges: {
+            hwid: true
+        },
+        githubRepo: 'ghostlane-project/ghostlane',
+        downloadLinks: {
+            android: 'https://play.google.com/store/apps/details?id=org.proofkit.app',
+            ios: 'https://apps.apple.com/app/id6795355210',
+            macos: 'https://github.com/ghostlane-project/ghostlane/releases/latest',
+            windows: 'https://github.com/ghostlane-project/ghostlane/releases/latest',
+            linux: 'https://github.com/ghostlane-project/ghostlane/releases/latest'
+        },
+        links: {
+            github: 'https://github.com/ghostlane-project/ghostlane'
+        }
     }
 ]
 
