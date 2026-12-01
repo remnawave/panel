@@ -613,6 +613,20 @@ export const CLIENTS: Client[] = [
             website: 'https://incy.cc/'
         }
     },
+    {
+        id: 'nimb',
+        name: 'Nimb',
+        core: 'xray',
+        platforms: ['ios'],
+        description: 'Native iOS client with VLESS (Reality), VMess, Trojan and Shadowsocks support. Widgets, Control Center and Dynamic Island.',
+        logo: '/clients/logo/nimb-dark.svg',
+        badges: {
+            hwid: true
+        },
+        downloadLinks: {
+            ios: 'https://apps.apple.com/app/nimb/id6835415042'
+        }
+    },
    {
         id: 'renoarx',
         name: 'RenoarX',
