@@ -11,18 +11,18 @@
 Requirements: Docker Engine with Compose v2, Node.js >= 22.12 (for initial `.env` generation), a domain, and an HTTPS reverse proxy (`APP_URL` must be an exact HTTPS origin — the app refuses plain HTTP in production). Pre-built `linux/amd64` images are published on GHCR (`ghcr.io/trillvertual/custodian-app`).
 
 ```bash
-# 1. Download release v0.6.0 and verify SHA-256 checksums
+# 1. Download release v0.6.1 and verify SHA-256 checksums
 mkdir -p /opt/custodian-download && cd /opt/custodian-download
-curl -fsSLO https://github.com/trillvertual/custodian/releases/download/v0.6.0/custodian-0.6.0-source.tar.gz
-curl -fsSLO https://github.com/trillvertual/custodian/releases/download/v0.6.0/SHA256SUMS
+curl -fsSLO https://github.com/trillvertual/custodian/releases/download/v0.6.1/custodian-0.6.1-source.tar.gz
+curl -fsSLO https://github.com/trillvertual/custodian/releases/download/v0.6.1/SHA256SUMS
 sha256sum --ignore-missing --check SHA256SUMS
 
 # 2. Extract and generate .env (creates random DB password and SETUP_TOKEN with 0600 permissions)
-tar -xzf custodian-0.6.0-source.tar.gz
-cd custodian-0.6.0
+tar -xzf custodian-0.6.1-source.tar.gz
+cd custodian-0.6.1
 npm ci
 npm run configure -- --url https://vault.example.com
-echo 'CUSTODIAN_IMAGE=ghcr.io/trillvertual/custodian-app:v0.6.0' >> .env
+echo 'CUSTODIAN_IMAGE=ghcr.io/trillvertual/custodian-app:v0.6.1' >> .env
 
 # 3. Pull and start (migrations run automatically on startup)
 docker compose pull app db
@@ -55,4 +55,4 @@ docker compose up -d --no-build --wait --wait-timeout 180
 curl --fail http://127.0.0.1:8080/api/health
 ```
 
-See the full [Operations Guide](https://github.com/trillvertual/custodian/blob/v0.6.0/docs/OPERATIONS.md) for backup rotation, rollback, and offline rescue instructions.
+See the full [Operations Guide](https://github.com/trillvertual/custodian/blob/v0.6.1/docs/OPERATIONS.md) for backup rotation, rollback, and offline rescue instructions.
