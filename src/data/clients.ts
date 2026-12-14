@@ -646,6 +646,26 @@ export const CLIENTS: Client[] = [
         links: {
             github: 'https://github.com/mihail-jdanov/DeskBox'
         }
+    },
+    {
+        id: 'justray',
+        name: 'JustRay',
+        core: 'singbox',
+        platforms: ['macos', 'windows', 'linux'],
+        description: 'A modern VPN client that lives in your terminal.',
+        logo: '/clients/logo/justray.svg',
+        badges: {
+            hwid: true
+        },
+        githubRepo: 'luynrs/justray',
+        downloadLinks: {
+            macos: 'https://github.com/luynrs/justray/releases/latest',
+            windows: 'https://github.com/luynrs/justray/releases/latest',
+            linux: 'https://github.com/luynrs/justray/releases/latest'
+        },
+        links: {
+            github: 'https://github.com/luynrs/justray'
+        }
     }
 ]
 
