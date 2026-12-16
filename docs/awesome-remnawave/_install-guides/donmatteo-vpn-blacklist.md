@@ -100,18 +100,17 @@ https://raw.githubusercontent.com/DonMatteoVPN/DonMatteo-VPN-Blacklist/refs/head
 https://raw.githubusercontent.com/DonMatteoVPN/DonMatteo-VPN-Blacklist/refs/heads/main/feeds/blacklist.json
 ```
 
+
 ### 🔌 Integration with VPN Services
 
-Compatible VPN bots, panels, and CRM systems can retrieve blacklist data through public feeds.
+The project provides public, machine-readable TXT and JSON blacklist feeds that can be used as data sources by compatible VPN bots, panels, and CRM systems.
 
-Example:
+Services that support external blacklist sources can retrieve these feeds directly from GitHub.
 
-```env
-BLACKLIST_CHECK_ENABLED=true
-BLACKLIST_GITHUB_URL=https://raw.githubusercontent.com/DonMatteoVPN/DonMatteo-VPN-Blacklist/refs/heads/main/blacklist.txt
-```
+The exact integration method and configuration depend on the receiving service and its supported formats. Please refer to the documentation of the respective service for setup instructions.
 
-For broader coverage, the merged feed can be used instead.
+For broader coverage, use the merged blacklist feed, which combines community reports with connected external sources.
+
 
 ## 🌍 Open-Source & GitHub-Based Infrastructure
 
