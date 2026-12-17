@@ -24,12 +24,15 @@ import WarpNativeInstallerGuide from '/docs/awesome-remnawave/\_install-guides/w
 import RemnavaweBedolagaBotGuide from '/docs/awesome-remnawave/\_install-guides/remnawave-bedolaga-bot.md'
 import RemnashopGuide from '/docs/awesome-remnawave/\_install-guides/remnashop.md'
 import RemnawaveMinishopGuide from '/docs/awesome-remnawave/\_install-guides/remnawave-minishop.md'
-import RemnawaveBackuperGuide from '/docs/awesome-remnawave/\_install-guides/remnawave-backuper.md'
 import XrayCheckerGuide from '/docs/awesome-remnawave/\_install-guides/xray-checker.md'
 import WhiteboxGuide from '/docs/awesome-remnawave/\_install-guides/whitebox.md'
 import XrayCheckerStatuspageGuide from '/docs/awesome-remnawave/\_install-guides/xray-checker-statuspage.md'
 import McpRemnawaveGuide from '/docs/awesome-remnawave/\_install-guides/mcp-remnawave.md'
 import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-billing.md'
+import ChillRemnaBotGuide from '/docs/awesome-remnawave/\_install-guides/chill-remna-bot.md'
+import RezeisReiwaGuide from '/docs/awesome-remnawave/\_install-guides/rezeis-reiwa.md'
+import ClodClashGuide from '/docs/awesome-remnawave/\_install-guides/clod-clash.md'
+import TerraformProviderRemnawaveGuide from '/docs/awesome-remnawave/\_install-guides/terraform-provider-remnawave.md'
 
 <HeroSection
     title="❤️ Awesome Remnawave"
@@ -95,8 +98,8 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         image="/awesome/xray-checker-statuspage.webp"
         githubRepo="Mrvibecodic/xray-checker-statuspage"
         links={{
-            github: 'https://github.com/Mrvibecodic/xray-checker-statuspage/tree/go-build',
-            telegram: 'https://t.me/+O5jAhwcYdYhlY2Yy'
+            github: 'https://github.com/Mrvibecodic/xray-checker-statuspage',
+            telegram: 'https://t.me/+FTC47eQY-NZkYjIy'
         }}
     >
         <XrayCheckerStatuspageGuide />
@@ -115,6 +118,20 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
     >
         <InfraBillingGuide />
     </ProjectCard>
+
+    <ProjectCard
+        id="remnawave-watchdog"
+        title="Remnawave Watchdog"
+        description="Self-healing agent for the panel server: watches containers, restarts what died, keeps backups, and reports to Telegram. Also exposes server health — disk, memory, load and CPU steal — plus an end-to-end traffic check that proves the VPN actually works, not just that the process is up."
+        author="vrezerni-netizen"
+        authorLink="https://github.com/vrezerni-netizen"
+        image="/awesome/remnawave-watchdog.webp"
+        githubRepo="vrezerni-netizen/remnawave-watchdog"
+        links={{
+            github: 'https://github.com/vrezerni-netizen/remnawave-watchdog'
+        }}
+    />
+
 </CategorySection>
 
 <CategorySection
@@ -178,11 +195,10 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         title="Remnawave Minishop"
         description="Modern Telegram bot, Web App/Telegram Mini App, customizable visual themes, email auth, tariffs, premium-squads, trial, referrals. Advanced web admin panel with users management and statistics."
         author="3252a8"
-        authorLink="https://github.com/3252a8"
+        authorLink="https://gitlab.com/3252a8"
         image="/awesome/remnawave-minishop.webp"
-        githubRepo="3252a8/remnawave-minishop"
         links={{
-            github: 'https://github.com/3252a8/remnawave-minishop',
+            gitlab: 'https://gitlab.com/3252a8/remnawave-minishop',
             docs: 'https://minishop.minidoc.cc',
             telegram: 'https://t.me/remnawave_minishop'
         }}
@@ -191,18 +207,39 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
     </ProjectCard>
 
     <ProjectCard
+        id="chill-remna-bot"
+        title="Chill Remna bot"
+        description="Telegram shop bot and admin panel for Remnawave in one Docker container (amd64/ARM64, SQLite or PostgreSQL). Plans with per-term prices, traffic and device limits, availability modes and private plan links; payments via Telegram Stars, YooKassa with auto-renewal, crypto, card transfer and more; wallet, promo codes, referrals and trial. Telegram Mini App and web cabinet with Telegram or e-mail login. Everything is configured from the Telegram chat — only the bot token and your Telegram ID go into docker-compose."
+        author="Mrvibecodic"
+        authorLink="https://github.com/Mrvibecodic"
+        image="/awesome/chill-remna-bot.webp"
+        githubRepo="Mrvibecodic/chill-remna-bot"
+        links={{
+            github: 'https://github.com/Mrvibecodic/chill-remna-bot',
+            docs: 'https://remna.shop',
+            telegram: 'https://t.me/+2lmP1yhxpCE3MDcy'
+        }}
+        aiPowered={true}
+    >
+        <ChillRemnaBotGuide />
+    </ProjectCard>
+
+    <ProjectCard
         id="rezeis"
         title="Rezeis + Reiwa"
-        description="A two-service stack that runs a whole VPN business on Remnawave. Rezeis is the operator panel — users, subscriptions, plans, nodes, payments, referral and partner programs, anti-fraud with 8 detectors and a full audit trail. Reiwa is the customer-facing edge, serving a Telegram bot, a Mini App and a web cabinet (PWA) from a single image. 15 payment gateways, multi-level partner commissions (L1/L2/L3), Passkey/WebAuthn with TOTP 2FA and 6 OAuth providers, and real-time metrics over WebSocket. Native integration through @remnawave/backend-contract."
+        description="A self-hosted storefront for Remnawave. Operators use Rezeis to set up plans, accept payments and customize the subscriber portal and bot menus. With Reiwa, subscribers can buy or renew a plan, connect devices, check traffic and get support through the web portal, PWA, Telegram Mini App or bot."
         author="dizzzable"
         authorLink="https://github.com/dizzzable"
         image="/awesome/rezeis.webp"
         githubRepo="dizzzable/rezeis"
         links={{
             github: 'https://github.com/dizzzable/rezeis',
+            docs: 'https://rezeiwa.rest/en/docs/',
             telegram: 'https://t.me/rezies_reiwa'
         }}
-    />
+    >
+        <RezeisReiwaGuide />
+    </ProjectCard>
 
 </CategorySection>
 
@@ -224,7 +261,7 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         links={{
             github: 'https://github.com/eGamesAPI/remnawave-reverse-proxy',
             docs: 'https://wiki.egam.es',
-            telegram: 'https://t.me/+G8GtPf9dW9FlMWVi'
+            telegram: 'https://t.me/+exJImnP90qU4YTIy'
         }}
         featured={true}
     >
@@ -284,30 +321,17 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
     <ProjectCard
         id="remnawave-backup-restore"
         title="Remnawave Backup & Restore"
-        description="The script automates backups and performs a restore of the Remnawave database."
+        description="Interactive script for backing up and restoring the Remnawave panel and Telegram shop bots. Scheduled backups to Telegram or S3, retention per storage, age encryption and selective restore."
         author="distillium"
         authorLink="https://github.com/distillium"
         image="/awesome/remnawave-backup-restore.webp"
         githubRepo="distillium/remnawave-backup-restore"
         links={{
-            github: 'https://github.com/distillium/remnawave-backup-restore'
+            github: 'https://github.com/distillium/remnawave-backup-restore',
+            docs: 'https://wiki.egam.es/configuration/backup-restore/'
         }}
     >
         <RemnawaveBackupRestoreGuide />
-    </ProjectCard>
-    <ProjectCard
-        id="remnawave-backuper"
-        title="Backuper"
-        description="Automated backup solution with unlimited size support and multi-platform delivery. Supports Gmail, Telegram, and Discord with password protection and Telegram topic integration."
-        author="erfjab"
-        authorLink="https://github.com/erfjab"
-        image="/awesome/remnawave-backuper.webp"
-        githubRepo="erfjab/Backuper"
-        links={{
-            github: 'https://github.com/erfjab/Backuper'
-        }}
-    >
-        <RemnawaveBackuperGuide />
     </ProjectCard>
 </CategorySection>
 
@@ -403,6 +427,23 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
     </ProjectCard>
 
     <ProjectCard
+        id="terraform-provider-remnawave"
+        title="Terraform Provider for Remnawave"
+        description="Community Terraform provider for managing Remnawave users, nodes, hosts, squads, billing, subscriptions, templates, panel settings, and more as version-controlled infrastructure, with import support and acceptance tests against real Remnawave backends."
+        author="batonogov"
+        authorLink="https://github.com/batonogov"
+        image="/awesome/terraform-provider-remnawave.webp"
+        githubRepo="batonogov/terraform-provider-remnawave"
+        links={{
+            github: 'https://github.com/batonogov/terraform-provider-remnawave',
+            docs: 'https://registry.terraform.io/providers/batonogov/remnawave/latest',
+            website: 'https://context7.com/batonogov/terraform-provider-remnawave'
+        }}
+    >
+        <TerraformProviderRemnawaveGuide />
+    </ProjectCard>
+
+    <ProjectCard
         id="version-regex-generator"
         title="Version Regex Generator"
         description="Utility for generating regular expressions to match application versions greater than or equal to a specified base version."
@@ -411,19 +452,6 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         image="/awesome/version-regex-generator.webp"
         links={{
             website: 'https://mitsuha44.github.io/version-regex-generator/'
-        }}
-    />
-
-    <ProjectCard
-        id="xray-config-ui-editor"
-        title="Xray Config UI Editor"
-        description="Not the simplest, but a fairly convenient X-Ray configuration editor that allows you to configure directly via the RemnaWave API. It also supports geofile viewing and outbound import, and includes a convenient Monaco editor for editing JSON directly if features are not available. Plus a couple of cosmetic features."
-        author="bropines & Gemini"
-        authorLink="https://github.com/bropines"
-        image="/awesome/xray-config-ui-editor.webp"
-        githubRepo="bropines/xray-config-ui-editor"
-        links={{
-            github: 'https://github.com/bropines/xray-config-ui-editor'
         }}
     />
 
@@ -464,7 +492,22 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         githubRepo="Mrvibecodic/remnawave-subscription-middleware"
         links={{
             github: 'https://github.com/Mrvibecodic/remnawave-subscription-middleware',
-            telegram: 'https://t.me/+GTkYbwX3alg0ZGEy'
+            telegram: 'https://t.me/+FTC47eQY-NZkYjIy'
+        }}
+    />
+
+    <ProjectCard
+        id="caddy-tblocker"
+        title="Caddy Torrent Blocker"
+        description="A Caddy image with a native in-memory TTL blocklist fed by the node's torrent-blocker webhook. Behind a CDN the node's own nftables ban never sees the real client address, because every packet reaching the node comes from the reverse proxy. This moves the ban to Caddy: it matches its trusted-proxy-aware client IP against the reported one, refuses everything that address sends next, and can tear down the WebSocket or XHTTP session already in flight instead of waiting for a reconnect. Ships an internal admin route for listing and lifting bans, an ignore list for infrastructure addresses, and a configurable block response so a ban stays indistinguishable from what the site normally returns."
+        author="Peter Solomon"
+        authorLink="https://github.com/Medium1992"
+        image="/awesome/caddy-tblocker.webp"
+        githubRepo="Medium1992/caddy-tblocker"
+        aiPowered={true}
+        links={{
+            github: 'https://github.com/Medium1992/caddy-tblocker',
+            telegram: 'https://t.me/+96HVPF3Ww6o3YTNi'
         }}
     />
 
@@ -521,21 +564,23 @@ import InfraBillingGuide from '/docs/awesome-remnawave/\_install-guides/infra-bi
         }}
     />
     <ProjectCard
-        id="flowvy"
-        title="Flowvy"
-        description="A polished Mihomo client that feels like a commercial VPN app, not a power-user dashboard. Connect, switch mode, and pick a host in two clicks from the tray."
-        author="x_kit_"
-        authorLink="https://github.com/this-xkit"
-        image="/awesome/flowvy.webp"
-        githubRepo="flowvy/desktop"
+        id="clod-clash"
+        title="Clod Clash (Windows, macOS, Linux, Android)"
+        description="Mihomo client made for Remnawave subscriptions: a desktop app for Windows, macOS and Linux (fork of Clash Verge Rev) and an Android app (fork of ClashMetaForAndroid with a new Jetpack Compose UI). One button to connect; the home screen shows what the panel sends — plan, expiry, traffic, announcements, server descriptions and links to the cabinet, support and bot. Runs on Clod Core, an open fork of stable Mihomo. The Android app link is in the details."
+        author="Mrvibecodic"
+        authorLink="https://github.com/Mrvibecodic"
+        image="/awesome/clod-clash.webp"
+        githubRepo="Mrvibecodic/clod-clash"
         hwidSupported={true}
         links={{
-            github: 'https://github.com/flowvy/desktop',
-            telegram: 'https://t.me/flowvy_client',
-            website: 'https://docs.flowvy.io'
+            github: 'https://github.com/Mrvibecodic/clod-clash',
+            docs: 'https://mrvibecodic.github.io/clod-clash/en/docs/',
+            telegram: 'https://t.me/+2lmP1yhxpCE3MDcy'
         }}
-        featured={true}
-    />
+        aiPowered={true}
+    >
+        <ClodClashGuide />
+    </ProjectCard>
 </CategorySection>
 
 ---
