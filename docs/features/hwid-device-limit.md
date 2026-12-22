@@ -71,6 +71,7 @@ Not all client applications send a HWID header. Here is the list of applications
 - [Incy](https://incy.cc/)
 - [RenoarX](https://github.com/RonnyFX/RenoarX)
 - [DeskBox](https://github.com/mihail-jdanov/DeskBox)
+- [Veil](https://github.com/The-Veil-Foundation/veil-macos) (macOS) - HWID can be disabled per subscription.
 
 ## For app developers
 
