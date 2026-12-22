@@ -646,6 +646,25 @@ export const CLIENTS: Client[] = [
         links: {
             github: 'https://github.com/mihail-jdanov/DeskBox'
         }
+    },
+    {
+        id: 'veil',
+        name: 'Veil',
+        core: 'other',
+        platforms: ['macos'],
+        description: 'Native macOS client with system proxy and TUN modes, powered by veil-core.',
+        logo: '/clients/logo/veil.webp',
+        badges: {
+            hwid: true
+        },
+        githubRepo: 'The-Veil-Foundation/veil-macos',
+        downloadLinks: {
+            macos: 'https://github.com/The-Veil-Foundation/veil-macos/releases/latest'
+        },
+        links: {
+            github: 'https://github.com/The-Veil-Foundation/veil-macos',
+            website: 'https://veil.faustyu.xyz/'
+        }
     }
 ]
 
