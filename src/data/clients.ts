@@ -401,6 +401,27 @@ export const CLIENTS: Client[] = [
         }
     },
     {
+        id: 'noctur',
+        name: 'Noctur',
+        core: 'mihomo',
+        platforms: ['windows', 'macos', 'linux'],
+        description: 'Native Mihomo client written in Rust, with a GPU-rendered interface.',
+        logo: '/clients/logo/noctur.webp',
+        githubRepo: 'derpcrawler/noctur',
+        badges: {
+            hwid: true
+        },
+        downloadLinks: {
+            windows: 'https://github.com/derpcrawler/noctur/releases/latest',
+            macos: 'https://github.com/derpcrawler/noctur/releases/latest',
+            linux: 'https://github.com/derpcrawler/noctur/releases/latest'
+        },
+        links: {
+            github: 'https://github.com/derpcrawler/noctur',
+            website: 'https://noctur.app'
+        }
+    },
+    {
         id: 'v2rayn',
         name: 'V2rayN',
         core: 'xray',
