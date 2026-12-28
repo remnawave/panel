@@ -646,6 +646,23 @@ export const CLIENTS: Client[] = [
         links: {
             github: 'https://github.com/mihail-jdanov/DeskBox'
         }
+    },
+    {
+        id: 'brig',
+        name: 'Brig',
+        core: 'xray',
+        platforms: ['android'],
+        description:
+            'Android client for multiple subscriptions with URL and QR code import, latency checks and expiry reminders.',
+        logo: '/clients/logo/brig.svg',
+        downloadLinks: {
+            android:
+                'https://play.google.com/store/apps/details?id=io.brig.client&referrer=utm_source%3Dremnawave%26utm_medium%3Dcatalog%26utm_campaign%3Dbrig_android'
+        },
+        links: {
+            website:
+                'https://getbrig.app/?utm_source=remnawave&utm_medium=catalog&utm_campaign=brig_android'
+        }
     }
 ]
 
