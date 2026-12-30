@@ -646,6 +646,30 @@ export const CLIENTS: Client[] = [
         links: {
             github: 'https://github.com/mihail-jdanov/DeskBox'
         }
+    },
+    {
+        id: 'rynet',
+        name: 'ryNet',
+        core: 'other',
+        platforms: ['android', 'windows', 'linux'],
+        description:
+            'Open-source VLESS and Hysteria 2 client with its own Rust core. Supports Xray JSON subscriptions and Android TV.',
+        logo: '/clients/logo/rynet-dark.svg',
+        githubRepo: 'yzewe/ryNet',
+        badges: {
+            hwid: true
+        },
+        downloadLinks: {
+            android: 'https://rynet.app/en/download/',
+            windows: 'https://rynet.app/en/download/',
+            linux: 'https://rynet.app/en/download/'
+        },
+        links: {
+            github: 'https://github.com/yzewe/ryNet',
+            telegram: 'https://t.me/rynetapp',
+            website: 'https://rynet.app/en/',
+            docs: 'https://rynet.app/en/docs/remnawave/'
+        }
     }
 ]
 
